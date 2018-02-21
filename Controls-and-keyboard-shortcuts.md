@@ -33,5 +33,19 @@ The app attempts to solve the current puzzle from the clues and if successful gi
 ### 10. Mode
 There are three mode buttons. From left to right they are "SETTING", "SOLVING" and "GENERATING". 
 
+When "SETTING" is selected, the grid shows the solution to the puzzle.  Drawing on the grid changes the clues accordingly. Cells are either filled (black) or empty (white).
+
+When "SOLVING" is selected, the grid shows the current working position. Drawing on the grid does not change the clues.  Cells may be unknown (grey) as well as filled (blue) or empty (yellow).
+
+When "GENERATING" is selected, the grid is cleared and the app attempts to generate a puzzle with the size and difficulty selected in the options.  This may take some time for large grids with high difficulty level.  The header bar displays a "Generating" label, a spinner and a cancel button.  Pressing the cancel button stops generating and returns to a cleared grid in the previous mode.  If generation succeeds, the app entered "SOLVING MODE".
+
+### 11. Options
+Clicking the options button displays a popup of the user adjustable parameters. Currently, these are:
+a) Difficulty.  The relative difficulty of the generated puzzles can be selected from this drop-down list. This takes effect when the "GENERATING" mode is entered.
+b) Board size.  The number of rows and columns may be changed using the sliders. This takes effect when the popup closes without cancelling.
+c) Title. This gives a title to the current puzzle and is saved in the puzzle file.
+
+To apply any changes press "Enter" or just click outside the popup.  To cancel any changes press "Escape".
+
 # Grid
 ## Move grid cursor
